@@ -1,5 +1,3 @@
-# Hier ist der Überblick über das geplante Projekt: 
-
 ## 1. Ergebnis
 Ziel ist die Entwicklung eines interaktiven Lernspiels, das Wissen über die Unterwasserwelt spielerisch vermittelt. Das Ergebnis ist zunächst ein funktionsfähiger Prototyp (MVP) eines 2D-Spiels, in dem der Spieler Unterwasserlebewesen scannt, um Wissensinhalte freizuschalten. Die Anwendung soll sowohl unterhaltend als auch lehrreich sein und in unter einer Stunde beendet werden können. Als Zielgruppe sind Spieler:innen ab 6 Jahren. 
 Geplantes Endprodukt:
