@@ -1,5 +1,5 @@
 - Tauchmission zur Erkundung des Meeres: Scannen der Unterwassertiere notwendig 
-> > Als Scannen fungiert der Lichtkegel (vgl. oben), Das Tier muss für eine vorgegebene Zeit im Lichtkegel gehalten werden 
+> > Als Scannen fungiert der Lichtkegel => Das Tier muss für eine vorgegebene Zeit im Lichtkegel gehalten werden 
 > > Freischaltung Skill-Punkte, sowie Wiki Einträge 
 - Wiki als Nachforschungsmöglichkeit: 
 > > Wissensvermittlung durch Erklärungstexte über die unterschiedlichen Tiere und deren Lebensweisen 
