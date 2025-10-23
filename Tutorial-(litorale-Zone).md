@@ -2,13 +2,13 @@
 
 | Tiere             | Besonderheiten | Infos |
 |-------------------|----------------|-------|
-| Echter Clownfisch |                |       |
-| Kugelfisch        |                |       |
-| Papageifisch      |                |       |
-| Seepferdchen      |                |       |
+| Echter Clownfisch (Amphiprioninae) |                |       |
+| Kugelfisch (Tetraodontidae) |                |       |
+| Papageifisch (Scaridae) |                |       |
+| Seepferdchen (Hippocampus) |                |       |
 | __Delfin. Qualle ?__  |                |       |
 
-Doktorfisch dient als HP-Quelle, daher hier noch Ersatz notwendig
+Doktorfisch (Acanthuridae) dient als HP-Quelle, daher hier noch Ersatz notwendig
 
 ## Hintergrund
 
