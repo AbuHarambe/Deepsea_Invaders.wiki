@@ -6,7 +6,7 @@
 | Kugelfisch        |                |       |
 | Papageifisch      |                |       |
 | Seepferdchen      |                |       |
-| Delfin. Qualle ?  |                |       |
+| __Delfin. Qualle ?__  |                |       |
 
 Doktorfisch dient als HP-Quelle, daher hier noch Ersatz notwendig
 
