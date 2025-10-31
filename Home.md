@@ -5,23 +5,24 @@ Zwischenstand:
 - Menüs implementiert
 - Wiki für Gegner fertig 
 
-ToDo: 
+ToDo 0.5: 
 - Gegnersprites
 - Gegnerlogik 
-- Bosssprites 
-- Bosslogik
 - Implementierung unterschiedlicher Level 
-- Level Hintergrund Design
 - Sounddesign (Menümusik, Levelmusik, Soundeffekte) 
 - Wiki Implementierung 
 - Zweistufen Implementierung (Wiki) 
-- Speedrun 
-- Collectibles (Optisch für Boot)
-- Survival-Elemente 
-- Easter Eggs im Hintergrund 
 - Wikitexte Sonderfische 
 - Wikitexte Level 
 - Speicherfunktion
 - Skill Tree 
 - Optionen 
 
+ToDo 1.0:
+- Bosssprites 
+- Bosslogik
+- Collectibles (Optisch für Boot)
+- Easter Eggs im Hintergrund 
+- Level Hintergrund Design
+- Speedrun 
+- Survival-Elemente 
